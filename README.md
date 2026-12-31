@@ -1,4 +1,4 @@
-## Hi there 👋
+![Appzarak](banner.png)
 
 <!--
 **Appzarak/appzarak** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
